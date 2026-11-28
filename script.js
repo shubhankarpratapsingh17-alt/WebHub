@@ -25,7 +25,8 @@ const websites = [
   {name:"Photopea", category:"Design", icon:"🪄", description:"Powerful browser-based image editor.", url:"https://www.photopea.com/"},
   {name:"Calculator.net", category:"Utilities", icon:"🧮", description:"Online calculators for math, finance and everyday tasks.", url:"https://www.calculator.net/"},
   {name:"Google Translate", category:"Utilities", icon:"🌍", description:"Translate text, websites and conversations between languages.", url:"https://translate.google.com/"},
-  {name:"Speedtest", category:"Utilities", icon:"⚡", description:"Check your internet connection speed and performance.", url:"https://www.speedtest.net/"}
+  {name:"Speedtest", category:"Utilities", icon:"⚡", description:"Check your internet connection speed and performance.", url:"https://www.speedtest.net/"},
+  {name:"StagePeek", category:"Utilities", icon:"🏟️", description:"Interactive 2D seat maps and 3D WebGL stage view simulator for 201+ concert venues worldwide.", url:"https://stagepeek.live/"}
 ];
 
 const categories = [
